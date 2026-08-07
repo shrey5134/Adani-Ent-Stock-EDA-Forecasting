@@ -4,9 +4,6 @@ EDA, a three-model price-prediction comparison and a Groq-written recommendation
 the ADANIENT daily OHLC dataset (2016-01-01 → 2023-01-30, 1,750 trading days), served
 through a FastAPI backend and a React dashboard.
 
-Built on the dataset and KNN model from
-[`info-gallary/ML_Models_HackNUthon`](https://github.com/info-gallary/ML_Models_HackNUthon/tree/main/Adani_Ent_Stock_Prediction).
-The original notebooks are kept unmodified in [`reference/`](reference/) for comparison.
 
 | | |
 |---|---|
